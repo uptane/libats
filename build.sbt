@@ -9,7 +9,7 @@ val Library = new {
     val prometheus = "0.16.0"
     val cats = "2.13.0"
     val logback = "1.6.10"
-    val flyway = "13.14.0"
+    val flyway = "13.15.0"
   }
 
   val javaUuidGenerator = "com.fasterxml.uuid" % "java-uuid-generator" % "5.2.0"
