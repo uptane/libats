@@ -1,5 +1,5 @@
 name := "libats-messaging"
 
 libraryDependencies ++= Seq(
-  "org.apache.pekko" %% "pekko-connectors-kafka" % "1.2.0"
+  "org.apache.pekko" %% "pekko-connectors-kafka" % "2.0.0"
 )
