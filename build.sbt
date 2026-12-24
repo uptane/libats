@@ -12,7 +12,7 @@ val Library = new {
     val flyway = "13.15.0"
   }
 
-  val javaUuidGenerator = "com.fasterxml.uuid" % "java-uuid-generator" % "5.2.0"
+  val javaUuidGenerator = "com.fasterxml.uuid" % "java-uuid-generator" % "5.2.1"
 
   val logback = "ch.qos.logback" % "logback-classic" % Version.logback
 
